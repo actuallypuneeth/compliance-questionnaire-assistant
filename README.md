@@ -16,7 +16,7 @@ How it will work:
 
 Plan:
 [x] Set up the repo and plan
-[x] Steps 1–4: load, split and search the regulation (no AI API needed)
+[ ] Steps 1–4: load, split and search the regulation (no AI API needed)
 [ ] Step 6: test set of 10 questions and first accuracy count
 [ ] Step 5: AI-drafted answers with citations
 [ ] Simple page to type a question into
